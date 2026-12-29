@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "media-encoder": {
+      "command": "node",
+      "args": [
+        "/path/to/Media-Encoder-MCP/dist/index.js"
+      ],
+      "env": {
+        "ALLOWED_PATHS": "/Users/you/Movies"
+      }
+    }
+  }
+}
